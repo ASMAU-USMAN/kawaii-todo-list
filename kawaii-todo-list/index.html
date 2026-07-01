@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kawaii Todo List</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="card">
+
+        <!-- Background Bunny -->
+        <div class="background-bunny"></div>
+
+        <!-- Heading -->
+        <header>
+            <h1>Kawaii Todo List</h1>
+        </header>
+
+        <!-- Add Task -->
+        <form class="add-task">
+
+            <input
+                type="text"
+                placeholder="Add your task"
+                aria-label="Task">
+
+            <button type="submit">
+                +
+            </button>
+        </form>
+        <!-- Status -->
+        <p class="status">
+            Tasks added successfully.
+        </p>
+        <!-- Todo List -->
+        <section class="todo-list">
+            <div class="todo-item">
+                <span class="task-text">
+                    Go to market.
+                </span>
+                <div class="actions">
+                    <button class="edit-btn" aria-label="Edit">
+                        ✎
+                    </button>
+                    <button class="delete-btn" aria-label="Delete">
+                        ✕
+                    </button>
+                </div>
+            </div>
+            <div class="todo-item">
+                <span class="task-text">
+                    To practice code
+                </span>
+                <div class="actions">
+                    <button class="edit-btn">
+                        ✎
+                    </button>
+                    <button class="delete-btn">
+                        ✕
+                    </button>
+                </div>
+            </div>
+            <div class="todo-item">
+                <span class="task-text">
+                    To learn new Hadith
+                </span>
+                <div class="actions">
+                    <button class="edit-btn">
+                        ✎
+                    </button>
+                    <button class="delete-btn">
+                        ✕
+                    </button>
+                </div>
+            </div>
+            <div class="todo-item">
+                <span class="task-text">
+                    To learn Arabic
+                </span>
+                <div class="actions">
+                    <button class="edit-btn">
+                        ✎
+                    </button>
+                    <button class="delete-btn">
+                        ✕
+                    </button>
+                </div>
+            </div>
+        </section>
+        <!-- Bunny Image -->
+        <footer>
+            <img
+                src="assets/bunny.png"
+                alt="Cute Bunny"
+                class="bunny">
+        </footer>
+    </main>
+</body>
+</html>
